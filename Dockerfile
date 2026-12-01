@@ -1,6 +1,6 @@
 # Ubuntu 26.04 LTS, pinned by digest for reproducible builds.
 # Dependabot keeps this updated (see .github/dependabot.yml).
-FROM ubuntu:26.04@sha256:6a06111c3b0a8600feadb270aec771dc239bf407b25625f93f44ab00e11f4d3c
+FROM ubuntu:26.04@sha256:d66b366dac61b575bee2aef07e9c26e8070096fbe84a3d4d3eb0da069b5d76db
 
 # Update apt-get and install necessary packages: openssh-server and borgbackup
 RUN apt-get update && apt-get install -y --no-install-recommends openssh-server borgbackup && \
